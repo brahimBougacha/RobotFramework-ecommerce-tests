@@ -1,0 +1,23 @@
+# Robot Framework Core
+robotframework==7.1.1
+
+# Bibliothèques Web Testing
+robotframework-seleniumlibrary==6.6.1
+selenium==4.27.1
+
+# WebDriver Manager
+webdriver-manager==4.0.2
+
+# Bibliothèques Base de Données
+robotframework-databaselibrary==1.4.4
+pymysql==1.1.1
+
+# Bibliothèques Utilitaires
+robotframework-requests==0.9.7
+robotframework-faker==5.0.0
+
+# Exécution parallèle
+robotframework-pabot==2.18.0
+
+# Rapports améliorés
+robotframework-metrics==3.3.4
